@@ -6,12 +6,10 @@
 
 ![趴趴（左）和翻滾（右）的並排動畫](usagi-duo.gif)
 
-預覽顯示安裝包內建的動作。要讓翻滾版在等待回覆時轉手手，可以在安裝前依照下方步驟套用。
-
 | 寵物 | 動作特色 |
 | --- | --- |
 | **烏薩奇・趴趴** | 趴著抬耳偷看、貼地跑、揮手、整團跳起。 |
-| **烏薩奇・翻滾** | 待機吹泡泡、戴花冠喊「呀哈」、前空翻、露屁屁和舉放大鏡。 |
+| **烏薩奇・翻滾** | 待機吹泡泡、戴花冠喊「呀哈」、前空翻、露屁屁、舉放大鏡，等待回覆時會轉手手。 |
 
 兩隻都用 v2 動畫圖集。每套有 9 種動畫及 16 個視線方向。
 
@@ -23,19 +21,10 @@
 
 [ChatGPT 桌面寵物說明](https://learn.chatgpt.com/docs/pets)
 
-## 翻滾版的轉手手動作
-
-安裝包內建一組可離線使用的等待動作。要套用和分享者使用的翻滾版相同的轉手手動作，請在解壓縮後的資料夾開啟 PowerShell，用 Python 3 執行以下指令，再把 `pets/usagi-roll` 複製到安裝位置。
-
-```powershell
-py -m pip install Pillow
-py restore_petdex_waiting.py
-```
-
-腳本會從 Petdex 下載瑞的原始圖格，套用原版的播放順序及尺寸調整。若來源暫時無法取得，仍可使用解壓縮後的寵物。
+已安裝舊版時，將新版的 `usagi-roll` 複製到同一位置，覆蓋同名檔案後重新整理寵物清單。轉手手動作已包含在圖集內。
 
 ## 作品來源
 
 - 烏薩奇角色出自ナガノ的《ちいかわ》。本專案為粉絲製作。[電視動畫官網](https://www.anime-chiikawa.jp/)
 - 翻滾版「檢查成果」的讀紙與放大鏡動作參考 Spencer 的 Usagi，圖格重新繪製。[Spencer 原作](https://www.aimcp.info/en/codex-pets/usagi-ec6f635e)
-- 翻滾版「等待回覆」的轉手手圖格由 Petdex 創作者瑞繪製，可用上方的腳本向 Petdex 取得。[Petdex 原作](https://petdex.dev/pets/usagi-9)
+- 翻滾版「等待回覆」的轉手手動作是依照 Petdex 創作者瑞的 Usagi 逐格描線。[Petdex 原作](https://petdex.dev/pets/usagi-9)
